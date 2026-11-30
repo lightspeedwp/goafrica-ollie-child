@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Rename the accommodation "Rondleidingen" section, its sticky menu item and its heading (was "Ontdek nu") to "Reizen", matching the live template.
 - Port slider, carousel, gallery and mega menu styling that only existed on `main` and never reached the live site:
   - Style the Carousel block (Swiper) arrows and dots to match the Tour Operator sliders, and hide its arrows on mobile.
   - Wrap slider dots that overflow, and clip sliders so the single mobile slide shows full width.
